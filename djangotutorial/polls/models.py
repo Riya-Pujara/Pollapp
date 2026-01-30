@@ -1,9 +1,7 @@
 from django.db import models
 
-<<<<<<< HEAD
 # Create your models here.
-=======
->>>>>>> 2c77f09 ([IMP]create question,choice model and repair migrate)
+
 
 class Question(models.Model):
     question_text = models.CharField(max_length=200)
